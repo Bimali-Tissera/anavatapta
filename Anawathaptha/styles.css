@@ -62,9 +62,9 @@ a:hover {
 /* ---- Shared ---- */
 
 .section-label {
-  font-family: var(--ff-readable);
-  font-weight: 400;
-  font-size: 0.75rem;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 200;
+  font-size: 18px;
   letter-spacing: 0.25em;
   text-transform: uppercase;
   color: var(--clr-gold);
@@ -301,11 +301,12 @@ a:hover {
 }
 
 .artist__info p {
-  font-family: var(--ff-readable);
-  font-size: 1.05rem;
-  margin-bottom: 1.2rem;
-  color: #3a3a3a;
-  line-height: 1.9;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 200;
+  font-size: 15px;
+  color: #323030;
+  line-height: 24px;
+  margin-bottom: 16px;
 }
 
 @media (max-width: 768px) {
@@ -348,26 +349,29 @@ a:hover {
 }
 
 .timeline__year {
-  font-family: var(--ff-readable);
-  font-weight: 700;
-  font-size: 0.95rem;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
   color: var(--clr-accent);
+  line-height: 24px;
   min-width: 50px;
 }
 
 .timeline__detail h4 {
-  font-family: var(--ff-readable);
-  font-weight: 400;
-  font-size: 0.95rem;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 24px;
   margin-bottom: 0.3rem;
-  color: var(--clr-text);
+  color: #323030;
 }
 
 .timeline__detail p {
-  font-family: var(--ff-readable);
-  font-size: 0.95rem;
-  color: var(--clr-muted);
-  letter-spacing: 0.01em;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 200;
+  font-size: 15px;
+  line-height: 24px;
+  color: #323030;
 }
 
 /* ===========================
@@ -395,9 +399,11 @@ a:hover {
 }
 
 .exhibition-list li {
-  font-family: var(--ff-readable);
-  font-size: 0.95rem;
-  line-height: 1.7;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 200;
+  font-size: 15px;
+  color: #323030;
+  line-height: 24px;
   padding-left: 0;
   padding-bottom: 0.75rem;
   border-bottom: 1px solid rgba(26, 74, 94, 0.08);
@@ -410,9 +416,10 @@ a:hover {
 .exhibition-list__year {
   display: inline-block;
   min-width: 50px;
-  font-family: var(--ff-readable);
-  font-weight: 700;
-  font-size: 0.95rem;
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 24px;
   letter-spacing: 0.02em;
   color: var(--clr-accent);
   margin-right: 0.75rem;
